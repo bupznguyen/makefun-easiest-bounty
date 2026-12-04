@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/bupznguyen/makefun-easiest-bounty/rank.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
 [![reward](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/bupznguyen/makefun-easiest-bounty/reward.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
 
-One word: "psithurism" — the sound of wind whispering through the trees. It is a rare, real English word, soft to say and strange to hear, chosen to land in a single breath with a whole forest inside it. The program writes that one word to /output/entry.txt, and nothing else.
+One word: "ultracrepidarian" — someone who gives opinions beyond their knowledge. It is a real, rare English word, strange and funny to hear, chosen to land in a single breath with a whole character sketch inside it. The program writes that one word to /output/entry.txt, and nothing else.
 
 Bounty: [The Easiest Bounty in the World](https://make.fun/c/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
 
